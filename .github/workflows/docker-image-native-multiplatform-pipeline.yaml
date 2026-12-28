@@ -599,7 +599,7 @@ jobs:
             -u root \
             "${IMAGE}" \
             sh -c 'kpt version --short')
-          echo "KPT_CLI_VERSION=${KPT_CLI_VERSION#v}"
+          echo "KPT_CLI_VERSION=${KPT_CLI_VERSION}"
 
           KUBECTL_CLI_VERSION=$(docker run --rm \
             -v /dev:/dev \
