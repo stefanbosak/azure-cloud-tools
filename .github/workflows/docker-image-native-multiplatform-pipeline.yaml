@@ -594,7 +594,7 @@ jobs:
             sh -c 'kops version --short')
           echo "KOPS_CLI_VERSION=${KOPS_CLI_VERSION#v}"
 
-          KPT_CLI_VERSION=cli/$(docker run --rm \
+          KPT_CLI_VERSION=cli/v$(docker run --rm \
             -v /dev:/dev \
             -u root \
             "${IMAGE}" \
