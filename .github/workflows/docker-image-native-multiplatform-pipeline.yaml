@@ -201,7 +201,7 @@ jobs:
           echo "HELM_CLI_RELEASE_VERSION=${HELM_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
           echo "K9S_CLI_RELEASE_VERSION=${K9S_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
           echo "KOPS_CLI_RELEASE_VERSION=${KOPS_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
-          echo "KPT_CLI_RELEASE_VERSION=${KPT_CLI_RELEASE_VERSION#cli/}" >> ${GITHUB_OUTPUT}
+          echo "KPT_CLI_RELEASE_VERSION=${KPT_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
           echo "KUBECTL_CLI_RELEASE_VERSION=${KUBECTL_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
           echo "KUSTOMIZE_CLI_RELEASE_VERSION=${KUSTOMIZE_CLI_RELEASE_VERSION#kustomize/}" >> ${GITHUB_OUTPUT}
           echo "SOFKA_CLI_RELEASE_VERSION=${SOFKA_CLI_RELEASE_VERSION}" >> ${GITHUB_OUTPUT}
@@ -594,7 +594,7 @@ jobs:
             sh -c 'kops version --short')
           echo "KOPS_CLI_VERSION=${KOPS_CLI_VERSION#v}"
 
-          KPT_CLI_VERSION=$(docker run --rm \
+          KPT_CLI_VERSION=cli/$(docker run --rm \
             -v /dev:/dev \
             -u root \
             "${IMAGE}" \
