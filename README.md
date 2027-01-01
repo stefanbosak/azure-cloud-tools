@@ -28,11 +28,11 @@
 | **Kustomize** | [`v5.8.3`](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) |
 | **OpenTofu** | [`1.13.14`](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) |
 | **Sofka** | [`v0.44.1`](https://github.com/nklmilojevic/sofka/releases/tag/v0.44.1) |
-| **SwarmCLI** | [`v2.8.0-rc1`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.8.0-rc1) |
+| **SwarmCLI** | [`v2.8.0-rc2`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.8.0-rc2) |
 | **Terraform** | [`1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) |
 | **Terragrunt** | [`v1.3.0-rc1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) |
 
-> 🔄 Last updated: 2026-12-30T22:28:22Z · [Build #371](https://github.com/stefanbosak/azure-cloud-tools/actions/runs/53118216728)
+> 🔄 Last updated: 2027-01-01T10:23:13+01:00 · [Build #372](https://github.com/stefanbosak/azure-cloud-tools/actions/runs/53130521947)
 <!-- VERSION_INFO_END -->
 
 ---
